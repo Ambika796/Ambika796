@@ -1,4 +1,4 @@
-# Hi there, I'm Ambika Sidgidgi 👋
+# Hi there, I'm Ambika Sidgiddi 👋
 
 ### Python Backend Developer | Software Developer | AI/ML Enthusiast
 
